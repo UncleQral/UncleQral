@@ -57,14 +57,6 @@ Ein Java-Projekt mit vollständiger Pokémon-Auswahl und rundenbasierter Battle-
 
 ---
 
-## 📊 GitHub Stats
-
-![Baran's GitHub Stats](https://github-readme-stats.vercel.app/api?username=UncleQral&show_icons=true&theme=dark&hide_border=true&bg_color=1A1A1A&icon_color=ff7b00&title_color=ffc300&text_color=ffffff)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=UncleQral&layout=compact&theme=dark&hide_border=true&bg_color=1A1A1A&title_color=ffc300&text_color=ffffff)
-
----
-
 ## 📫 Kontakt
 
 [![Email](https://img.shields.io/badge/Email-Baran__Bugdayci%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Baran_Bugdayci@outlook.com)
